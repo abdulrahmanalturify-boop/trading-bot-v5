@@ -1,23 +1,23 @@
 570 symbols, 569 already known
-50/570 · 22s · {'ok': 50, 'none': 0, 'error': 0}
-100/570 · 100s · {'ok': 100, 'none': 0, 'error': 0}
-150/570 · 126s · {'ok': 150, 'none': 0, 'error': 0}
-200/570 · 144s · {'ok': 200, 'none': 0, 'error': 0}
-250/570 · 161s · {'ok': 250, 'none': 0, 'error': 0}
-300/570 · 179s · {'ok': 300, 'none': 0, 'error': 0}
-350/570 · 196s · {'ok': 349, 'none': 1, 'error': 0}
-400/570 · 213s · {'ok': 399, 'none': 1, 'error': 0}
-450/570 · 231s · {'ok': 449, 'none': 1, 'error': 0}
-500/570 · 248s · {'ok': 499, 'none': 1, 'error': 0}
-550/570 · 264s · {'ok': 549, 'none': 1, 'error': 0}
-570/570 · 271s · {'ok': 569, 'none': 1, 'error': 0}
-AAPL: inst 66.487 ins 1.686 instf 67.628 n 7790 rep 2026-09-30 6m {'buys': 12, 'sells': 21, 'net_pct': 0.2} hist 11 · 1M inst 0.14 · top: Blackrock Inc. 7.96%, Vanguard Capital Management LLC 6.57%, State Street Corporation 4.28%
-MSFT: inst 76.912 ins 0.116 instf 77.002 n 8305 rep 2026-09-30 6m {'buys': 17, 'sells': 11, 'net_pct': 3.1} hist 11 · 1M inst 1.12 · top: Blackrock Inc. 8.18%, Vanguard Capital Management LLC 6.55%, State Street Corporation 4.32%
-NVDA: inst 71.588 ins 4.036 instf 74.599 n 7813 rep 2026-09-30 6m {'buys': 18, 'sells': 9, 'net_pct': -0.4} hist 11 · 1M inst 0.181 · top: Blackrock Inc. 8.05%, Vanguard Capital Management LLC 6.39%, State Street Corporation 4.25%
-AMZN: inst 69.066 ins 8.859 instf 75.78 n 7993 rep 2026-09-30 6m {'buys': 60, 'sells': 65, 'net_pct': 0.0} hist 11 · 1M inst 0.222 · top: Blackrock Inc. 6.92%, Vanguard Capital Management LLC 5.91%, State Street Corporation 3.70%
-TSLA: inst 44.777 ins 17.823 instf 54.489 n 5298 rep 2026-09-30 6m {'buys': 6, 'sells': 6, 'net_pct': 75.9} hist 11 · 1M inst 1.091 · top: Blackrock Inc. 5.42%, Vanguard Capital Management LLC 4.67%, State Street Corporation 3.00%
-META: inst 78.69 ins 0.167 instf 78.821 n 6817 rep 2026-09-30 6m {'buys': 27, 'sells': 44, 'net_pct': 36.1} hist 11 · 1M inst -0.114 · top: Blackrock Inc. 7.84%, Vanguard Capital Management LLC 6.52%, FMR, LLC 4.58%
-CRWV: inst 74.925 ins 18.354 instf 91.769 n 1386 rep 2026-09-30 6m {'buys': 86, 'sells': 108, 'net_pct': -10.6} hist 11 · 1M inst -1.966 · top: Magnetar Financial LLC 10.24%, Nvidia Corp 10.13%, Blackrock Inc. 6.38%
-PLTR: inst 66.581 ins 3.516 instf 69.007 n 4063 rep 2026-09-30 6m {'buys': 11, 'sells': 20, 'net_pct': 0.3} hist 11 · 1M inst 1.947 · top: Blackrock Inc. 8.70%, Vanguard Capital Management LLC 6.73%, State Street Corporation 4.78%
-JPM: inst 75.516 ins 0.421 instf 75.835 n 6470 rep 2026-09-30 6m {'buys': 6, 'sells': 3, 'net_pct': -0.1} hist 11 · 1M inst -0.093 · top: Blackrock Inc. 7.66%, Vanguard Capital Management LLC 6.55%, State Street Corporation 4.68%
-KO: inst 68.32 ins 9.913 instf 75.838 n 4739 rep 2026-09-30 6m {'buys': 14, 'sells': 15, 'net_pct': -0.0} hist 11 · 1M inst 0.081 · top: Berkshire Hathaway, Inc 9.30%, Blackrock Inc. 7.53%, Vanguard Capital Management LLC 5.89%
+50/570 · 17s · {'ok': 50, 'none': 0, 'error': 0}
+100/570 · 34s · {'ok': 100, 'none': 0, 'error': 0}
+150/570 · 50s · {'ok': 150, 'none': 0, 'error': 0}
+200/570 · 66s · {'ok': 200, 'none': 0, 'error': 0}
+250/570 · 83s · {'ok': 250, 'none': 0, 'error': 0}
+300/570 · 99s · {'ok': 300, 'none': 0, 'error': 0}
+350/570 · 116s · {'ok': 349, 'none': 1, 'error': 0}
+400/570 · 132s · {'ok': 399, 'none': 1, 'error': 0}
+450/570 · 148s · {'ok': 449, 'none': 1, 'error': 0}
+500/570 · 165s · {'ok': 499, 'none': 1, 'error': 0}
+550/570 · 181s · {'ok': 549, 'none': 1, 'error': 0}
+570/570 · 188s · {'ok': 569, 'none': 1, 'error': 0}
+AAPL: inst 66.498 ins 1.686 instf 67.639 n 7790 rep 2026-09-30 6m {'buys': 11, 'sells': 21, 'net_pct': 0.2} hist 12 · 1M inst 0.132 · top: Blackrock Inc. 7.96%, Vanguard Capital Management LLC 6.57%, State Street Corporation 4.28%
+MSFT: inst 76.928 ins 0.116 instf 77.017 n 8306 rep 2026-09-30 6m {'buys': 17, 'sells': 11, 'net_pct': 3.1} hist 12 · 1M inst 1.13 · top: Blackrock Inc. 8.18%, Vanguard Capital Management LLC 6.55%, State Street Corporation 4.32%
+NVDA: inst 71.597 ins 4.036 instf 74.609 n 7816 rep 2026-09-30 6m {'buys': 18, 'sells': 9, 'net_pct': -0.4} hist 12 · 1M inst 0.077 · top: Blackrock Inc. 8.05%, Vanguard Capital Management LLC 6.39%, State Street Corporation 4.25%
+AMZN: inst 69.074 ins 8.86 instf 75.789 n 7996 rep 2026-09-30 6m {'buys': 61, 'sells': 67, 'net_pct': 0.1} hist 12 · 1M inst 0.292 · top: Blackrock Inc. 6.92%, Vanguard Capital Management LLC 5.91%, State Street Corporation 3.70%
+TSLA: inst 44.783 ins 17.823 instf 54.496 n 5296 rep 2026-09-30 6m {'buys': 6, 'sells': 6, 'net_pct': 75.9} hist 12 · 1M inst 1.05 · top: Blackrock Inc. 5.42%, Vanguard Capital Management LLC 4.67%, State Street Corporation 3.00%
+META: inst 78.707 ins 0.167 instf 78.838 n 6816 rep 2026-09-30 6m {'buys': 27, 'sells': 43, 'net_pct': 36.2} hist 12 · 1M inst 1.177 · top: Blackrock Inc. 7.84%, Vanguard Capital Management LLC 6.52%, FMR, LLC 4.58%
+CRWV: inst 74.975 ins 18.365 instf 91.841 n 1384 rep 2026-09-30 6m {'buys': 92, 'sells': 108, 'net_pct': -9.0} hist 12 · 1M inst -2.213 · top: Magnetar Financial LLC 10.24%, Nvidia Corp 10.13%, Blackrock Inc. 6.38%
+PLTR: inst 66.668 ins 3.509 instf 69.092 n 4070 rep 2026-09-30 6m {'buys': 16, 'sells': 27, 'net_pct': 1.3} hist 12 · 1M inst 1.876 · top: Blackrock Inc. 8.70%, Vanguard Capital Management LLC 6.73%, State Street Corporation 4.78%
+JPM: inst 75.519 ins 0.421 instf 75.838 n 6470 rep 2026-09-30 6m {'buys': 6, 'sells': 3, 'net_pct': -0.1} hist 12 · 1M inst -0.083 · top: Blackrock Inc. 7.66%, Vanguard Capital Management LLC 6.55%, State Street Corporation 4.68%
+KO: inst 68.323 ins 9.913 instf 75.842 n 4739 rep 2026-09-30 6m {'buys': 14, 'sells': 15, 'net_pct': -0.0} hist 12 · 1M inst 0.066 · top: Berkshire Hathaway, Inc 9.30%, Blackrock Inc. 7.53%, Vanguard Capital Management LLC 5.89%
