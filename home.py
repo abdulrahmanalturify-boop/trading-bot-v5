@@ -297,7 +297,7 @@ def _sa():
     return MK.is_sa()
 
 
-HERO_NAME = "IBR"            # the name in the home page's hero, its watermark and its footer (the owner's word, 2026-10-23)
+HERO_NAME = "TURA"           # the name in the home page's hero, its watermark and its footer (back to TURA at the owner's word, 2026-12-05)
 
 
 def top_html(chips_html=""):
