@@ -1,27 +1,27 @@
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FOX"}}}
 yfinance 1.8.0 · 841 symbols, 841 already saved
-50/841 · 21s · {'ok': 50, 'kept': 0}
-100/841 · 42s · {'ok': 100, 'kept': 0}
-150/841 · 62s · {'ok': 150, 'kept': 0}
-200/841 · 82s · {'ok': 200, 'kept': 0}
-250/841 · 102s · {'ok': 250, 'kept': 0}
-300/841 · 123s · {'ok': 300, 'kept': 0}
-350/841 · 144s · {'ok': 350, 'kept': 0}
-400/841 · 164s · {'ok': 400, 'kept': 0}
-450/841 · 185s · {'ok': 450, 'kept': 0}
-500/841 · 205s · {'ok': 500, 'kept': 0}
-550/841 · 225s · {'ok': 550, 'kept': 0}
-600/841 · 245s · {'ok': 600, 'kept': 0}
-650/841 · 265s · {'ok': 650, 'kept': 0}
-700/841 · 285s · {'ok': 700, 'kept': 0}
-750/841 · 305s · {'ok': 750, 'kept': 0}
-800/841 · 325s · {'ok': 800, 'kept': 0}
-841/841 · 342s · {'ok': 841, 'kept': 0}
-META: 161 fields · price 660.62 · cap 1688703991808 · PE 22.539066 · margin 0.31145 · rec {'strongBuy': 11, 'buy': 46, 'hold': 5, 'sell': 1, 'strongSell': 0} · 2026-12-09
-NKE: 162 fields · price 34.38 · cap 51064918016 · PE 16.528847 · margin 0.0674 · rec {'strongBuy': 2, 'buy': 8, 'hold': 25, 'sell': 6, 'strongSell': 3} · 2026-12-09
-AAPL: 162 fields · price 354.05 · cap 5145118638080 · PE 38.90659 · margin 0.27604 · rec {'strongBuy': 6, 'buy': 20, 'hold': 12, 'sell': 3, 'strongSell': 3} · 2026-12-09
-TSM: 154 fields · price 337.64 · cap 1751160848384 · PE 22.082407 · margin 0.51116 · rec {'strongBuy': 6, 'buy': 14, 'hold': 1, 'sell': 0, 'strongSell': 0} · 2026-12-09
-2222.SR: 140 fields · price 26.78 · cap 6478280261632 · PE 14.39785 · margin 0.23211999 · rec {'strongBuy': 4, 'buy': 6, 'hold': 8, 'sell': 0, 'strongSell': 0} · 2026-12-09
-1120.SR: 137 fields · price 60.7 · cap 364200001536 · PE 14.182242 · margin 0.68202 · rec {'strongBuy': 2, 'buy': 4, 'hold': 10, 'sell': 0, 'strongSell': 0} · 2026-12-09
-sizes 2998 KB figures, 1761 KB texts, 979 KB insiders
-insiders: {'META': 40, 'NKE': 30, 'AAPL': 34, 'TSLA': 4, 'CRWV': 40}
+50/841 · 30s · {'ok': 50, 'kept': 0}
+100/841 · 59s · {'ok': 100, 'kept': 0}
+150/841 · 88s · {'ok': 150, 'kept': 0}
+200/841 · 117s · {'ok': 200, 'kept': 0}
+250/841 · 147s · {'ok': 250, 'kept': 0}
+300/841 · 176s · {'ok': 300, 'kept': 0}
+350/841 · 205s · {'ok': 350, 'kept': 0}
+400/841 · 234s · {'ok': 400, 'kept': 0}
+450/841 · 264s · {'ok': 450, 'kept': 0}
+500/841 · 293s · {'ok': 500, 'kept': 0}
+550/841 · 322s · {'ok': 550, 'kept': 0}
+600/841 · 351s · {'ok': 600, 'kept': 0}
+650/841 · 380s · {'ok': 650, 'kept': 0}
+700/841 · 409s · {'ok': 700, 'kept': 0}
+750/841 · 438s · {'ok': 750, 'kept': 0}
+800/841 · 467s · {'ok': 800, 'kept': 0}
+841/841 · 491s · {'ok': 841, 'kept': 0}
+META: 161 fields · price 687.34 · cap 1757006921728 · PE 23.096104 · margin 0.31145 · rec {'strongBuy': 11, 'buy': 46, 'hold': 5, 'sell': 1, 'strongSell': 0} · 2026-12-12
+NKE: 162 fields · price 34.16 · cap 50738147328 · PE 16.423077 · margin 0.0674 · rec {'strongBuy': 2, 'buy': 8, 'hold': 25, 'sell': 6, 'strongSell': 3} · 2026-12-12
+AAPL: 162 fields · price 338.65 · cap 4921323159552 · PE 37.711582 · margin 0.27604 · rec {'strongBuy': 6, 'buy': 20, 'hold': 12, 'sell': 3, 'strongSell': 3} · 2026-12-12
+TSM: 156 fields · price 330.97 · cap 1716567015424 · PE 21.449772 · margin 0.51116 · rec {'strongBuy': 6, 'buy': 14, 'hold': 1, 'sell': 0, 'strongSell': 0} · 2026-12-12
+2222.SR: 140 fields · price 26.88 · cap 6502470909952 · PE 14.451612 · margin 0.23211999 · rec {'strongBuy': 4, 'buy': 6, 'hold': 8, 'sell': 0, 'strongSell': 0} · 2026-12-12
+1120.SR: 137 fields · price 60.4 · cap 362400022528 · PE 14.112149 · margin 0.68202 · rec {'strongBuy': 2, 'buy': 4, 'hold': 10, 'sell': 0, 'strongSell': 0} · 2026-12-12
+sizes 3005 KB figures, 1760 KB texts, 998 KB insiders
+insiders: {'META': 40, 'NKE': 30, 'AAPL': 35, 'TSLA': 5, 'CRWV': 40}
